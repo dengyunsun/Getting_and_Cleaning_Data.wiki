@@ -1,0 +1,1 @@
+Please remove your solutions to the Coursera quiz questions. Sharing them is against the Honour Code. Thank you.
